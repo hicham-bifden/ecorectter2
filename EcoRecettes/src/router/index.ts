@@ -5,7 +5,15 @@ import TabsPage from '../views/TabsPage.vue'
 const routes: Array<RouteRecordRaw> = [
   {
     path: '/',
-    redirect: '/tabs/stock'
+    redirect: '/login'
+  },
+  {
+    path: '/login',
+    component: () => import('@/views/LoginPage.vue')
+  },
+  {
+    path: '/signup',
+    component: () => import('@/views/SignupPage.vue')
   },
   {
     path: '/tabs/',
@@ -17,15 +25,15 @@ const routes: Array<RouteRecordRaw> = [
       },
       {
         path: 'stock',
-        component: () => import('@/views/Tab1Page.vue')
+        component: () => import('@/views/StockPage.vue')
       },
       {
         path: 'recettes',
-        component: () => import('@/views/Tab2Page.vue')
+        component: () => import('@/views/RecettesPage.vue')
       },
       {
         path: 'statistiques',
-        component: () => import('@/views/Tab3Page.vue')
+        component: () => import('@/views/StatistiquesPage.vue')
       }
     ]
   }

@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "bifden"
+  },
+  "targets": {
+    "bifden": {
+      "hosting": {
+        "ecorecettes-bif": [
+          "ecorecettes-bif"
+        ]
+      }
+    }
+  }
+}
